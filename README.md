@@ -25,7 +25,7 @@ Backend Developer building secure, scalable REST APIs and web applications with 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[E-Commerce Perfume Web Application](https://github.com/Sowmya918/E-Commerce-Perfume-Web-Application)** | E-commerce web application for a perfume store. | Java |
+| **[E-Commerce Perfume Web Application](https://github.com/Sowmya918/E-Commerce-Perfume-Web-Application)** | E-commerce web application for a perfume store. | Java, Spring Boot, PostgreSQL | 
 | **[OOP Bank Management System](https://github.com/Sowmya918/OOP-Bank-Management-System)** | Core Java console application demonstrating OOP concepts through a Bank Management System. | Java |
 | **[OOPS Bank Management System](https://github.com/Sowmya918/OOPS-Bank-Management-System)** | Bank Management System implementation using Object-Oriented Programming principles. | Java |
 | **[Leetcode](https://github.com/Sowmya918/Leetcode)** | Solutions to LeetCode coding problems and algorithmic practice. | Java |
