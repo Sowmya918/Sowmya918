@@ -31,6 +31,7 @@ Backend Developer building secure, scalable REST APIs and web applications with 
 | **[Leetcode](https://github.com/Sowmya918/Leetcode)** | Solutions to LeetCode coding problems and algorithmic practice. | Java |
 | **[Arrays](https://github.com/Sowmya918/Arrays)** | Array-based problems and Data Structures implementations. | Java |
 | **[demo](https://github.com/Sowmya918/demo)** | HTML demo project. | HTML |
+| **[Bank Management System](https://github.com/Sowmya918/BankManagementSystem)** | Backend banking application built with Java. | Java, Spring Boot, PostgreSQL |
 
 ---
 
